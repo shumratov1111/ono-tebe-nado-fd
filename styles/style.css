@@ -1,1 +1,409 @@
-/* место для вашего кода */
+header {
+  height: 293px;
+    display: grid;
+    grid-template-columns: 1fr min-content 1fr;
+    grid-auto-flow: column;
+}
+
+.header__menu {
+  padding-left: 50px;
+  justify-self: start;
+  padding-top: 133px;
+
+}
+
+.header__links-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 90px;
+  width: 391px;
+  height: 22px;
+  padding-top: 0px;
+  gap: 13px;
+}
+
+.header__links-list-item {
+  font-family: Raleway;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+.header__link_active {
+  border-bottom: 1px solid #000;
+}
+
+.header__links-list-item_no-bullit {
+  list-style: circle;
+}
+
+.header__logo {
+  padding-top: 92px;
+}
+
+.header__logo-image {
+  width: 148px;
+  height: 105px;
+}
+.address {
+  font-family: Raleway;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 24.3px;
+  letter-spacing: 0%;
+}
+
+.header__address {
+  justify-self: end;
+  padding-right: 50px;
+  padding-top: 95px;
+}
+
+.header__address-links-list-item {
+  list-style: none;
+  
+}
+
+.header__address-links-list-item {
+  width: 240px;
+}
+
+.cover {
+  min-height: 757px;
+  background-image: url(/images/cover.jpg);
+  position: relative;
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+.cover__title {
+  text-transform: uppercase;
+}
+
+.aligned-text {
+  display: block;
+  letter-spacing: 30%;
+  color: #fff;
+}
+
+.aligned-text_left {
+  width: 286px;
+  height: 115px;
+  font-size: 100px;
+  text-align: start;
+  padding: 165px 0 0 50px;
+}
+
+.aligned-text_center { 
+  width: 339px;
+  height: 115px;
+  font-size: 100px;
+  text-align: center;
+  padding: 135px 0 0 380px;
+}
+
+.aligned-text_right {
+  width: 387px;
+  height: 115px;
+  font-size: 100px;
+  text-align: end;
+  padding: 135px 0 0 663px;
+}
+
+.cover__description {
+  display: flex;
+  width: 1050px;
+  height: 51px;
+  padding-left: 50px;
+  padding-top: 248px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cover__description-text {
+  font-family: Raleway;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #fff;
+  word-spacing: 18px;
+  width: 637px;
+}
+
+.bet-button {
+  width: 256px;
+  height: 51px;
+  background: transparent;
+  border: 2px solid #fff;
+  padding: 12px 24px;
+  color: #fff;
+  cursor: pointer;
+  font-family: Raleway;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.lots {
+  width: 1052px;
+  height: 723px;
+  margin-top: 182px;
+  margin-left: 24px;
+}
+
+.lots__heading {
+  width: 121;
+  height: 47;
+  left: 40px;
+  opacity: 1;
+  font-family: Raleway;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  padding-left: 40px;
+
+}
+
+.lots__card-list {
+  display: grid;
+  grid-template-columns: 334px 334px 334px;
+  gap: 25px;
+  padding-top: 31px;
+  padding-bottom: 35px;
+}
+
+.lots__card-list-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.card {
+  position: relative;
+  height: 596px;
+}
+
+.card_type_film {
+  background-image: url(/images/card-lot-01.jpg);
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+}
+
+.card_type_book {
+  background-image: url(/images/card-lot-02.jpg);
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+}
+
+.card_type_picture {
+  background-image: url(/images/card-lot-03.jpg);
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+}
+
+.card__title {
+  width: 294px;
+  font-family: Raleway;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 22px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-style: solid;
+  text-decoration-thickness: 0%;
+  color: #fff;
+  padding: 48px 0 0 40px;
+  text-decoration: underline;
+}
+
+.card__text {
+  width: 294px;
+  font-family: Raleway;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: #fff;
+  padding-left: 40px;
+}
+
+.card__text-film {
+  padding-top: 278px;
+}
+
+.card__text-book {
+  padding-top: 36px;
+}
+
+.card__text-picture {
+  padding-top: 131px;
+}
+
+.lots__look-more-link {
+  width: 192;
+  height: 23;
+  top: 700px;
+  left: 40px;
+  opacity: 1;
+  font-family: Raleway;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border-bottom: 1px solid #000000;
+  margin-left: 40px;
+  margin-top: 30px;
+}
+
+.about {
+  width: 1052px;
+  height: 595px;
+  margin-top: 120px;
+  margin-left: 24px;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+}
+
+.about__column {
+  width: 240px;
+  height: 240px;
+  background-color: #000; 
+  border-radius: 50%;
+  margin-top: 35px;
+  margin-left: 47px;
+}
+
+.about__logo {
+  width: 194px;
+  height: 178px;
+  padding-top: 64px;
+  padding-left: 46px;
+}
+
+.about__title {
+  width: 291px;
+  height: 47px;
+  top: 3px;
+  opacity: 1;
+  font-family: Raleway;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  margin-bottom: 99px;
+}
+
+.about__column-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding-left: 120px;
+}
+
+.about__text {
+  width: 695px;
+  height: 312px;
+  top: 150px;
+  opacity: 1;
+}
+
+.about__text-item {
+  font-family: Raleway;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  padding-bottom: 24px;
+  width: 688px;
+}
+
+.footer {
+  width: 1100px;
+  height: 180px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 180px;
+}
+
+.address__footer {
+  margin-left: 50px;
+}
+
+.footer__menu {
+  height: 64px;
+}
+
+.footer__menu-list {
+  justify-items: center;
+  height: 64px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.footer__menu-list-item {
+  list-style-type: none;
+  font-family: Raleway;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.footer__social-list {
+  display: flex;
+  justify-content: space-evenly;
+  list-style-type: none;
+  margin-left: 29px;
+}
+
+.footer__menu-link_active {
+  border-bottom: 1px solid #000;
+}
+
+.footer__social-icon {
+  height: 48px;
+  width: 48px;
+}
