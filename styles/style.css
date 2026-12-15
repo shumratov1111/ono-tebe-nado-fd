@@ -65,7 +65,7 @@ header {
   text-underline-offset: 4px;
 }
 
-.header__address-links-item {
+.address-links-item {
   list-style: none;
   width: 240px;
 }
@@ -357,7 +357,9 @@ header {
   width: 48px;
 }
 
-.footer__address-links-item {
+.address-link {
   list-style: none;
   text-underline-offset: 4px;
 }
+
+
