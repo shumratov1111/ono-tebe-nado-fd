@@ -61,7 +61,7 @@ header {
   width: 290px;
 }
 
-.header__address-link {
+.address-link { /*Не понимаю что от меня требуеться вы в след раз если можно просто напишете что я не так сделал поподробнее*/
   text-underline-offset: 4px;
 }
 
@@ -69,7 +69,6 @@ header {
   list-style: none;
   width: 240px;
 }
-
 
 .cover {
   min-height: 757px;
@@ -175,9 +174,11 @@ header {
 
 .card-link {
   text-decoration: none;
+  min-height: 596px;
+  width: 334px;
   display: flex;
   flex-direction: column;
-  height: 596px;
+  justify-content: space-between;
 }
 
 .lots__card-list {
@@ -191,7 +192,6 @@ header {
 .lots__card-list-item {
   display: flex;
   align-items: flex-start;
-  justify-content: flex-start;
 }
 
 .card {
@@ -200,10 +200,6 @@ header {
   z-index: 1;
   background-size: cover;
   background-position: center;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding-bottom: 47px;
 }
 
 .card_type_film {
@@ -242,6 +238,7 @@ header {
   line-height: 120%;
   color: #fff;
   padding-left: 40px;
+  padding-bottom: 50px;
 }
 
 .lots__look-more-link {
@@ -320,6 +317,7 @@ header {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   margin-top: 160px;
+  margin-bottom: 82px;
 }
 
 .address__footer {
@@ -331,7 +329,7 @@ header {
   display: flex;
   justify-content: space-between;
   flex-direction: column;
-  height: 64px;
+  gap: 4px;
 }
 
 .footer__menu-link-item {
